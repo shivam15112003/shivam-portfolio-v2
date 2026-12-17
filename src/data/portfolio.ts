@@ -139,6 +139,19 @@ export const experienceEntries: ExperienceEntry[] = [
     ],
   },
   {
+    role: "Technical and Market Research Intern",
+    company: "HCLTech",
+    location: "Noida, India",
+    timeline: "April 2024 – June 2024",
+    techStack: ["Technical Research", "Market Research", "Research Reporting"],
+    summary:
+      "Research internship in technical and market analysis, completed while pursuing a B.Tech in Artificial Intelligence at Amity University.",
+    highlights: [
+      "Conducted technical and market research as part of the internship project.",
+      "Submitted a technical and market research report that HCL Technologies assessed as satisfactory.",
+    ],
+  },
+  {
     role: "Machine Learning & AI Specialist",
     company: "RSRTechno",
     location: "Noida, India",
