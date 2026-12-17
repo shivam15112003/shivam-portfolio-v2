@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-const audioUrl = `${import.meta.env.BASE_URL}audio/portfolio-ambient.wav`;
+const audioUrl = `${import.meta.env.BASE_URL}audio/quiet-orbit.mp3`;
 
 const SoundToggle = () => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
