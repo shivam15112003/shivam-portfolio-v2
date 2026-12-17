@@ -15,8 +15,8 @@ const baseUrl = import.meta.env.BASE_URL;
 export const socialLinks: SocialLink[] = [
   {
     label: "Email",
-    href: "mailto:sshar443@asu.edu",
-    note: "sshar443@asu.edu",
+    href: "mailto:sharmashivam15112003@gmail.com",
+    note: "sharmashivam15112003@gmail.com",
   },
   {
     label: "LinkedIn",
