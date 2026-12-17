@@ -6,10 +6,10 @@ const Experience = () => {
       <div className="section-frame">
         <div className="section-heading">
           <p className="section-kicker">Work Experience</p>
-          <h2>Applied AI work across research systems and production ML.</h2>
+          <h2>Applied AI work across perception, state estimation, and production ML.</h2>
           <p>
-            Roles focused on agentic AI systems, production ML pipelines, and
-            explainable analytics tools that turn complex data into action.
+            Roles focused on state estimation, perception systems, production ML
+            pipelines, and explainable analytics tools that turn complex data into action.
           </p>
         </div>
 
