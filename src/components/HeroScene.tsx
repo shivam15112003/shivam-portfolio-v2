@@ -16,7 +16,7 @@ const supportsWebGL = () => {
 };
 
 const HeroFallback = () => {
-  const profileImageUrl = `${import.meta.env.BASE_URL}images/shivam-profile.jpeg`;
+  const profileImageUrl = `${import.meta.env.BASE_URL}images/shivam-profile.svg`;
 
   return (
     <div className="hero-scene-fallback">

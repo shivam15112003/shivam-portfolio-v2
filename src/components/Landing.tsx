@@ -2,7 +2,7 @@ import { heroHighlights, profile, quickFacts } from "../data/portfolio";
 import HeroScene from "./HeroScene";
 
 const Landing = () => {
-  const profileImageUrl = `${import.meta.env.BASE_URL}images/shivam-profile.jpeg`;
+  const profileImageUrl = `${import.meta.env.BASE_URL}images/shivam-profile.svg`;
 
   return (
     <section className="hero-section" id="top">
