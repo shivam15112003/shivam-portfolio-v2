@@ -39,7 +39,7 @@ export const profile: Profile = {
   school: "Arizona State University",
   shortBio:
     "I build systems that connect computer vision, robotics, and LLM-assisted workflows. My recent work spans agentic robot control, autonomous analytics pipelines, and AI-first automation projects that stay grounded in deployable engineering.",
-  resumeUrl: `${baseUrl}docs/Shivam_AI_Robotics_resume.pdf`,
+  resumeUrl: `${baseUrl}docs/Shivam_Sharma_resume.html`,
   socialLinks,
 };
 
@@ -210,9 +210,9 @@ export const featuredProjects: Project[] = [
     featured: true,
   },
   {
-    title: "LinkedIn LLM AutoApply Bot",
+    title: "General Automation Application Bot",
     summary:
-      "An intelligent job application assistant that tailors resumes and cover letters with LLM support, detects LinkedIn apply flows, and uses safe click-and-type automation for structured application steps.",
+      "A general automation application bot that searches online for roles and applies across any application portal — not only LinkedIn. It tailors resumes and cover letters with LLM support and uses safe click-and-type automation for structured application steps on any automation application flow.",
     tags: ["Automation", "LLM", "Selenium", "LaTeX"],
     githubUrl:
       "https://github.com/shivam15112003/LinkedIn-LLM-AutoApply-Bot",
@@ -240,11 +240,12 @@ export const featuredProjects: Project[] = [
     featured: true,
   },
   {
-    title: "AutoML Universal System",
+    title: "Autonomous Diagnostic Agent",
     summary:
-      "An enterprise-style AutoML system for automated preprocessing, model selection, hyperparameter tuning, evaluation, and deployment-minded experimentation.",
-    tags: ["AutoML", "Model Selection", "Tuning", "Deployment"],
-    githubUrl: "https://github.com/shivam15112003/AutoML-Universal-System",
+      "Agentic AI for industrial telemetry diagnostics, historical cycle analysis, and energy reasoning. Read-only diagnostic tools gather evidence across rounds while deterministic Python calculations handle the engineering math, keeping control actions outside the AI boundary.",
+    tags: ["Agentic AI", "Telemetry", "Diagnostics", "Python"],
+    githubUrl:
+      "https://github.com/shivam15112003/Industrial-AI-diagnostic-agent",
     featured: true,
   },
 ];
