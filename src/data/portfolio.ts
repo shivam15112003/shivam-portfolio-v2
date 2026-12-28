@@ -39,7 +39,7 @@ export const profile: Profile = {
   school: "Arizona State University",
   shortBio:
     "I build systems that connect computer vision, robotics, and LLM-assisted workflows. My recent work spans agentic robot control, autonomous analytics pipelines, and AI-first automation projects that stay grounded in deployable engineering.",
-  resumeUrl: `${baseUrl}docs/Shivam_Sharma_Master_Resume_Robotics_Autonomous_Systems_resume.html`,
+  resumeUrl: `${baseUrl}docs/Shivam_Sharma_Master_Resume_AI_Robotics_Autonomous_Systems_resume.html`,
   socialLinks,
 };
 
