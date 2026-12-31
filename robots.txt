@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shivam15112003.github.io/shivam-portfolio-v2/sitemap.xml
